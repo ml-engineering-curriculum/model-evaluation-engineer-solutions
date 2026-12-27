@@ -2,7 +2,7 @@
 
 ML Engineering Curriculum · Level 30 · [learning](https://github.com/ml-engineering-curriculum/model-evaluation-engineer-learning) · [solutions](https://github.com/ml-engineering-curriculum/model-evaluation-engineer-solutions)
 
-_Generated 2026-12-20 by `aicg org completeness`._
+_Generated 2026-12-27 by `aicg org completeness`._
 
 **Overall: 100%**
 
@@ -22,11 +22,11 @@ _Generated 2026-12-20 by `aicg org completeness`._
 | `mod-105-llm-as-judge-platforms` | ✅ Complete | 38,140 | 7 | 5 | — | 5/5 |
 | `mod-106-human-evaluation` | ✅ Complete | 38,921 | 7 | 4 | — | 4/4 |
 | `mod-107-generative-and-multimodal-eval` | ✅ Complete | 42,489 | 7 | 5 | — | 5/5 |
-| `mod-108-agent-and-tool-eval` | ✅ Complete | 39,896 | 6 | 5 | — | 5/5 |
-| `mod-109-safety-and-red-team-eval` | ✅ Complete | 29,924 | 7 | 5 | — | 5/5 |
-| `mod-110-production-eval-regression` | ✅ Complete | 34,428 | 7 | 6 | — | 6/6 |
-| `mod-111-eval-platform-engineering` | ✅ Complete | 27,752 | 6 | 5 | — | 5/5 |
-| `mod-112-eval-systems-design` | ✅ Complete | 29,126 | 6 | 4 | — | 4/4 |
+| `mod-108-agent-and-tool-eval` | ✅ Complete | 39,894 | 6 | 5 | — | 5/5 |
+| `mod-109-safety-and-red-team-eval` | ✅ Complete | 46,591 | 7 | 5 | — | 5/5 |
+| `mod-110-production-eval-regression` | ✅ Complete | 51,501 | 7 | 6 | — | 6/6 |
+| `mod-111-eval-platform-engineering` | ✅ Complete | 45,422 | 6 | 5 | — | 5/5 |
+| `mod-112-eval-systems-design` | ✅ Complete | 46,706 | 6 | 4 | — | 4/4 |
 
 ## How this is calculated
 
